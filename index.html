@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kudzu Antiques + Modern | Website redesign concept</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#E30444;--pink-d:#B8033A;--yellow:#FBC502;--green:#1F6B35;--ink:#1E1E24;--cream:#FFF8EC;--blush:#FFF0F4;--text:#55555C;--line:#EEE5DA}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:120px}
+body{margin:0;font-family:'Open Sans',Arial,sans-serif;color:var(--text);font-size:17px;line-height:1.7;background:#fff}
+h1,h2,h3,h4{font-family:Inter,Arial,sans-serif;color:var(--ink);margin:0;line-height:1.08;font-weight:800;letter-spacing:-.02em}
+p{margin:0}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+.eyebrow{display:inline-block;font:800 12px Inter,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--pink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;font:800 15px Inter,sans-serif;text-decoration:none;border-radius:40px;transition:background .2s,transform .2s}
+.btn:hover{transform:translateY(-1px)}
+.btn-pink{background:var(--pink);color:#fff}.btn-pink:hover{background:var(--pink-d)}
+.btn-yellow{background:var(--yellow);color:var(--ink)}.btn-yellow:hover{background:#FFD334}
+.btn-line{color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}.btn-line:hover{background:var(--ink);color:#fff}
+.ic{width:18px;height:18px;flex:none}
+
+.concept-bar{background:#FFF7E8;color:#6B4A12;text-align:center;font:700 13px/1.4 'Open Sans',sans-serif;padding:7px 16px;border-bottom:1px solid #F0DFC0}
+.holiday{background:var(--green);color:#fff;text-align:center;font:600 15px/1.4 'Open Sans',sans-serif;padding:9px 16px}
+.holiday b{color:var(--yellow)}
+.topbar{background:var(--pink);color:#fff;font-size:14.5px}
+.topbar .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 20px;min-height:42px;padding-top:4px;padding-bottom:4px}
+.topbar a{color:#fff;text-decoration:none}
+.topbar .l{display:flex;flex-wrap:wrap;gap:6px 22px}
+.topbar .l a,.topbar .l span{display:inline-flex;align-items:center;gap:7px}
+.social{display:flex;gap:8px}
+.social a{width:30px;height:30px;border-radius:50%;border:1.5px solid rgba(255,255,255,.8);display:grid;place-items:center}
+
+.site-header{background:#fff;position:sticky;top:0;z-index:60;box-shadow:0 4px 20px rgba(30,30,36,.08)}
+.hdr{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:92px;position:relative}
+.brand img{height:70px;width:auto}
+.main-nav{display:flex;align-items:center;gap:0}
+.item{position:relative}
+.top{display:flex;align-items:center;gap:5px;padding:12px 11px;font:700 15px Inter,sans-serif;color:var(--ink);text-decoration:none;background:none;border:0;cursor:pointer;white-space:nowrap}
+.top:hover{color:var(--pink)}
+.sub{position:absolute;left:0;top:100%;min-width:250px;background:#fff;border-top:3px solid var(--yellow);border-radius:0 0 12px 12px;box-shadow:0 20px 40px rgba(30,30,36,.15);padding:10px;display:none}
+.item:hover .sub,.item:focus-within .sub{display:block}
+.sub a{display:block;padding:9px 12px;border-radius:8px;text-decoration:none;color:var(--text);font-size:15px}
+.sub a:hover{background:var(--blush);color:var(--pink)}
+.main-nav .cta{margin-left:10px;min-height:46px;padding:0 20px}
+.menu-btn{display:none;align-items:center;gap:8px;background:#fff;border:2px solid var(--pink);color:var(--pink);border-radius:40px;padding:0 16px;min-height:46px;font:800 15px Inter,sans-serif;cursor:pointer}
+.menu-btn .i-close{display:none}
+.menu-btn[aria-expanded="true"] .i-open{display:none}
+.menu-btn[aria-expanded="true"] .i-close{display:inline}
+
+.hero{background:var(--cream);position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;right:-120px;top:-80px;width:520px;height:420px;background:var(--yellow);clip-path:polygon(22% 0,100% 30%,70% 100%,0 72%);opacity:.9}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center;padding-top:72px;padding-bottom:84px}
+.hero h1{font-size:clamp(44px,5.6vw,76px);margin:14px 0 6px;font-weight:900}
+.hero h1 span{color:var(--pink)}
+.hero .tag{font:italic 800 clamp(22px,2.4vw,30px) Inter,sans-serif;color:var(--pink);margin-bottom:20px}
+.hero p.lead{font-size:19px;max-width:540px}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero .ph{position:relative}
+.hero .ph img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:28px;box-shadow:0 30px 60px rgba(30,30,36,.18)}
+.hero .badge{position:absolute;left:-26px;bottom:34px;background:#fff;border-radius:18px;padding:16px 20px;box-shadow:0 18px 36px rgba(30,30,36,.15);display:flex;gap:14px;align-items:center}
+.hero .badge b{display:block;font:900 30px Inter,sans-serif;color:var(--pink);line-height:1}
+.hero .badge span{font:700 14px/1.3 Inter,sans-serif;color:var(--ink)}
+.hero .badge2{position:absolute;right:-14px;top:30px;background:var(--pink);color:#fff;border-radius:50%;width:122px;height:122px;display:grid;place-items:center;text-align:center;font:800 13px/1.2 Inter,sans-serif;transform:rotate(8deg);box-shadow:0 14px 28px rgba(227,4,68,.35)}
+.hero .badge2 b{display:block;font-size:24px}
+
+.stats{background:var(--ink);color:#fff}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;padding-top:30px;padding-bottom:30px;text-align:center}
+.stats b{display:block;font:900 34px Inter,sans-serif;color:var(--yellow);line-height:1.1}
+.stats span{font-size:14px;color:#C8C8CF}
+
+section.pad{padding:92px 0}
+.head{max-width:760px;margin:0 auto 46px;text-align:center}
+.head h2{font-size:clamp(34px,4vw,52px);margin-top:10px}
+.head p{margin-top:14px}
+.stores{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.store{position:relative;border-radius:24px;overflow:hidden;min-height:540px;display:flex;align-items:flex-end;color:#fff;text-decoration:none}
+.store img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.store:hover img{transform:scale(1.05)}
+.store::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(20,10,14,.85) 100%)}
+.store .b{position:relative;z-index:1;padding:28px}
+.store .n{display:inline-block;background:var(--yellow);color:var(--ink);font:900 13px Inter,sans-serif;padding:5px 11px;border-radius:30px;margin-bottom:12px}
+.store h3{color:#fff;font-size:32px;font-weight:900}
+.store p{color:#EDE6E8;margin:6px 0 14px}
+.store ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.store li{font:700 13px Inter,sans-serif;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);padding:5px 11px;border-radius:30px}
+.gifts-row{margin-top:24px;background:var(--blush);border-radius:24px;padding:26px 30px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
+.gifts-row h3{font-size:24px}
+.gifts-row p{margin-top:4px}
+
+.reviews{background:var(--cream)}
+.rating{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px 16px;margin:-20px 0 38px}
+.rating b{font:900 20px Inter,sans-serif;color:var(--ink);letter-spacing:.06em}
+.stars{color:#F5B400;font-size:22px;letter-spacing:2px}
+.rgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.review{margin:0;background:#fff;border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:14px;box-shadow:0 10px 26px rgba(30,30,36,.06)}
+.review p{font-size:15.5px}
+.review figcaption{margin-top:auto;display:flex;align-items:center;gap:10px;font:700 15px Inter,sans-serif;color:var(--ink)}
+.review figcaption span{width:38px;height:38px;border-radius:50%;background:var(--pink);color:#fff;display:grid;place-items:center;font-size:14px}
+.review small{display:block;font:400 12.5px 'Open Sans',sans-serif;color:#8A8A92}
+
+.split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.split h2{font-size:clamp(32px,3.6vw,46px);margin:10px 0 18px}
+.split p+p{margin-top:14px}
+.story .ph{position:relative}
+.story .ph>img{width:100%;border-radius:24px;aspect-ratio:4/3.2;object-fit:cover}
+.story .owners{position:absolute;right:-20px;bottom:-26px;background:#fff;border-radius:20px;padding:10px;box-shadow:0 18px 36px rgba(30,30,36,.18);display:flex;gap:12px;align-items:center;max-width:300px}
+.story .owners img{width:84px;height:84px;border-radius:14px;object-fit:cover}
+.story .owners b{display:block;font:800 16px Inter,sans-serif;color:var(--ink)}
+.story .owners span{font-size:13px;line-height:1.4;display:block}
+.press{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.press span{font:700 13px Inter,sans-serif;padding:7px 13px;border-radius:30px;background:var(--blush);color:var(--pink)}
+
+.services{background:var(--ink);color:#CFCFD6}
+.services .head h2{color:#fff}
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.svc a{display:block;border:1px solid #34343C;border-radius:22px;padding:30px;text-decoration:none;transition:border-color .2s,transform .2s}
+.svc a:hover{border-color:var(--yellow);transform:translateY(-3px)}
+.svc .ib{width:54px;height:54px;border-radius:16px;background:var(--yellow);color:var(--ink);display:grid;place-items:center;margin-bottom:18px}
+.svc h3{color:#fff;font-size:23px;margin-bottom:8px}
+.svc span.more{display:inline-block;margin-top:14px;font:800 14px Inter,sans-serif;color:var(--yellow)}
+
+.finds{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:14px}
+.finds img{width:100%;height:330px;object-fit:cover;border-radius:18px}
+.finds-cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:30px}
+
+.team{background:var(--blush)}
+.team .ph img{width:100%;max-height:520px;object-fit:cover;object-position:center 30%;border-radius:24px}
+
+.visit .grid{display:grid;grid-template-columns:1.3fr 1fr;gap:24px}
+.vcard{border-radius:24px;padding:38px;background:#fff;border:2px solid var(--line)}
+.vcard.main{background:var(--pink);border-color:var(--pink);color:#FFE3EA}
+.vcard.main h3,.vcard.main a{color:#fff}
+.vcard h3{font-size:28px;margin:8px 0 20px}
+.vcard dl{margin:0;display:grid;grid-template-columns:90px 1fr;gap:12px 16px}
+.vcard dt{font:800 12px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding-top:4px}
+.vcard dd{margin:0}
+.vcard dd a{font-weight:700}
+.vcard.main .eyebrow{color:var(--yellow)}
+.vcard .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.side{display:grid;gap:24px}
+.family{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:6px}
+.family div{background:var(--cream);border-radius:14px;padding:14px 16px;font-size:14.5px;line-height:1.5}
+.family b{display:block;font:800 15px Inter,sans-serif;color:var(--ink)}
+
+footer{background:#16161B;color:#A7A7B0;padding:66px 0 26px;font-size:15px}
+footer .cols{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:34px}
+footer h3{color:#fff;font:800 13px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;margin-bottom:14px}
+footer a{color:#fff;text-decoration:none}
+footer a:hover{color:var(--yellow)}
+footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px}
+footer .flogo{background:#fff;border-radius:16px;padding:8px 14px;display:inline-block;margin-bottom:16px}
+footer .flogo img{height:64px;width:auto}
+footer .legal{border-top:1px solid #2A2A31;margin-top:42px;padding-top:22px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:13px}
+
+@media (max-width:1180px){
+ .main-nav{display:none;position:absolute;left:-28px;right:-28px;top:100%;background:#fff;flex-direction:column;align-items:stretch;gap:0;padding:6px 28px 24px;box-shadow:0 18px 30px rgba(30,30,36,.15);max-height:calc(100vh - 160px);overflow:auto}
+ .main-nav.open{display:flex}
+ .top{width:100%;justify-content:space-between;padding:14px 2px;border-bottom:1px solid var(--line)}
+ .sub{position:static;box-shadow:none;border-top:0;padding:4px 0 10px;display:none;min-width:0}
+ .item:hover .sub{display:none}
+ .item.open .sub,.item:focus-within .sub{display:block}
+ .item.open .top svg{transform:rotate(180deg)}
+ .main-nav .cta{margin:18px 0 0}
+ .menu-btn{display:inline-flex}
+ .rgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:900px){
+ .hero .wrap,.split,.visit .grid{grid-template-columns:1fr}
+ .hero .badge{left:14px}
+ .hero .badge2{right:10px}
+ .stores,.svc{grid-template-columns:1fr}
+ .store{min-height:420px}
+ .stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .finds{grid-template-columns:1fr 1fr}
+ .finds img{height:240px}
+ .finds img:first-child{grid-column:span 2}
+ .story .owners{right:14px}
+ .story .ph{margin-bottom:30px}
+ footer .cols{grid-template-columns:1fr 1fr}
+ section.pad{padding:72px 0}
+}
+@media (max-width:640px){
+ .wrap{padding:0 18px}
+ .main-nav{left:-18px;right:-18px;padding:6px 18px 24px}
+ .hdr{min-height:78px}
+ .brand img{height:54px}
+ .topbar .wrap{justify-content:center}
+ .topbar .hide-s,.social{display:none}
+ .holiday{font-size:13.5px}
+ .hero::before{display:none}
+ .hero .wrap{padding-top:46px;padding-bottom:60px;gap:40px}
+ .hero .badge2{width:98px;height:98px;font-size:11px}
+ .hero .badge2 b{font-size:19px}
+ .rgrid,footer .cols,.family{grid-template-columns:1fr}
+ .vcard{padding:26px 22px}
+ .vcard dl{grid-template-columns:1fr;gap:2px}
+ .vcard dd{margin-bottom:12px}
+ .cb-long{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="concept-bar">Website redesign concept by Mayowa Adejayan<span class="cb-long">, not the official site</span>. Visit <a href="https://kudzuantiques.com/">kudzuantiques.com</a></div>
+<div class="holiday"><b>Holiday hours:</b> Mon-Sat 10am-6pm &amp; Sun 11am-6pm · Kudzu Archives open Sun-Thurs 11-5</div>
+
+<div class="topbar"><div class="wrap">
+<div class="l">
+<a href="tel:+14043736498"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>404-373-6498</a>
+<a class="hide-s" href="https://maps.app.goo.gl/fucyAgLvwNG1ktbG9"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>2928 E Ponce De Leon Ave, Decatur</a>
+</div>
+<div class="social">
+<a href="https://www.facebook.com/kudzuantiques" aria-label="Facebook"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H8v4h2v8h4v-8h3l1-4h-4V8z"/></svg></a>
+<a href="https://www.instagram.com/kudzuantiques/" aria-label="Instagram"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+<a href="https://www.youtube.com/@KudzuAntiques" aria-label="YouTube"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10 9l5 3-5 3z"/><rect x="2.5" y="5" width="19" height="14" rx="4" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+</div>
+</div></div>
+
+<header class="site-header">
+<div class="wrap hdr">
+<a href="#" class="brand"><img src="images/logo.jpg" alt="Kudzu Antiques + Modern" width="528" height="390"></a>
+<nav id="main-nav" class="main-nav" aria-label="Main">
+<div class="item"><button class="top" type="button">Antiques <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></button>
+<div class="sub"><a href="https://kudzuantiques.com/antiques/">All Antiques</a><a href="https://kudzuantiques.com/kudzu-imports-2/">Kudzu Imports</a><a href="https://kudzuantiques.com/antiques/antique-furniture/">Antique Furniture</a><a href="https://kudzuantiques.com/antiques/antique-lighting/">Antique Lighting</a><a href="https://kudzuantiques.com/antiques/smalls-unique-finds/">Smalls &amp; Unique Finds</a></div></div>
+<div class="item"><a class="top" href="https://kudzuantiques.com/antiques/midcentury-modern/">Mid-Century</a></div>
+<div class="item"><button class="top" type="button">New <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></button>
+<div class="sub"><a href="https://kudzuantiques.com/new-and-modern/">All New &amp; Modern</a><a href="https://kudzuantiques.com/custom-sofas/">Custom Sofas</a><a href="https://kudzuantiques.com/new-and-modern/#contemporary">Contemporary Furniture</a><a href="https://kudzuantiques.com/new-and-modern/#newdecor2">New Decor</a><a href="https://kudzuantiques.com/new-and-modern/#lighting">Lighting</a><a href="https://kudzuantiques.com/new-and-modern/#garden2">Garden</a></div></div>
+<div class="item"><a class="top" href="https://kudzuantiques.com/gifts/">Gifts</a></div>
+<div class="item"><a class="top" href="https://kudzuantiques.com/kudzu-dealers/">Dealers</a></div>
+<div class="item"><a class="top" href="#services">Services</a></div>
+<div class="item"><a class="top" href="https://kudzuantiques.com/news/">News</a></div>
+<div class="item"><a class="top" href="#story">About</a></div>
+<a class="btn btn-pink cta" href="#visit">Visit Us</a>
+</nav>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path class="i-open" d="M4 7h16M4 12h16M4 17h16"/><path class="i-close" d="M6 6l12 12M18 6L6 18"/></svg><span>Menu</span></button>
+</div>
+</header>
+
+<main>
+<section class="hero">
+<div class="wrap">
+<div>
+<p class="eyebrow">Decatur, GA · Atlanta’s Best since 1979</p>
+<h1>The Kudzu <span>Experience</span></h1>
+<p class="tag">It’s like 3 stores in one!</p>
+<p class="lead">An antique store, a new furniture store, a vintage dealers mall and a gift shop, all under one roof in a fantastic 26,000 sq. ft. space. New items arrive every day.</p>
+<div class="actions"><a class="btn btn-pink" href="#stores">Explore the 3 Stores</a><a class="btn btn-line" href="https://maps.app.goo.gl/fucyAgLvwNG1ktbG9">Map &amp; Directions</a></div>
+</div>
+<div class="ph">
+<img src="images/exterior-sign.jpg" alt="The Kudzu antique market sign and sculptures outside the Decatur store">
+<div class="badge"><div><b>26,000</b><span>sq. ft. of antiques,<br>vintage &amp; new</span></div></div>
+<div class="badge2"><div><b>Best of</b>Atlanta<br>since ’79</div></div>
+</div>
+</div>
+</section>
+
+<div class="stats"><div class="wrap">
+<div><b>1979</b><span>Atlanta’s oldest family-owned antique &amp; furniture business</span></div>
+<div><b>26,000</b><span>sq. ft. showroom in Decatur</span></div>
+<div><b>966</b><span>Google reviews, rated Excellent</span></div>
+<div><b>Daily</b><span>New arrivals, every single day</span></div>
+</div></div>
+
+<section class="pad" id="stores">
+<div class="wrap">
+<div class="head"><p class="eyebrow">3 stores in one</p><h2>Something old, something new, something you never knew you needed</h2></div>
+<div class="stores">
+<a class="store" href="https://kudzuantiques.com/antiques/"><img src="images/cat-antiques.jpg" alt="Antique rugs, banjo and wooden chest"><div class="b"><span class="n">01</span><h3>Antiques</h3><p>Antique &amp; midcentury European imports, shipped in by the container.</p><ul><li>Furniture</li><li>Lighting</li><li>Smalls &amp; finds</li></ul></div></a>
+<a class="store" href="https://kudzuantiques.com/new-and-modern/"><img src="images/cat-new.jpg" alt="Styled living room with new furniture"><div class="b"><span class="n">02</span><h3>New &amp; Modern</h3><p>New furnishings and décor, plus custom sofas made your way.</p><ul><li>Custom sofas</li><li>Décor</li><li>Garden</li></ul></div></a>
+<a class="store" href="https://kudzuantiques.com/kudzu-dealers/"><img src="images/cat-vintage.jpg" alt="Mid-century teak table and art in a dealer booth"><div class="b"><span class="n">03</span><h3>Vintage Dealers</h3><p>Booths from great local dealers, full of Americana, MCM and clothing.</p><ul><li>Americana</li><li>Mid-century</li><li>Clothing</li></ul></div></a>
+</div>
+<div class="gifts-row"><div><h3>Plus a gift shop full of surprises</h3><p>Stocking stuffers, ornaments, Christmas décor and one-of-a-kind finds.</p></div><a class="btn btn-yellow" href="https://kudzuantiques.com/gifts/">Shop Gifts</a></div>
+</div>
+</section>
+
+<section class="pad reviews" id="reviews">
+<div class="wrap">
+<div class="head"><p class="eyebrow">Reviews from our customers</p><h2>“Like stepping through a portal to a dream world”</h2></div>
+<div class="rating"><b>EXCELLENT</b><span class="stars" aria-label="5 stars">★★★★★</span><span>Based on <a href="https://search.google.com/local/writereview?placeid=ChIJVXgYwGMH9YgR_hCpA6bQ3Ck">966 Google reviews</a></span></div>
+<div class="rgrid">
+<figure class="review"><span class="stars" aria-hidden="true">★★★★★</span><p>“Such a great mix of new and old items. The shop is massive, with bits and bobs everywhere you look! … The staff are incredible, warm, friendly and knowledgeable.”</p><figcaption><span>DD</span><div>D D<small>Google review</small></div></figcaption></figure>
+<figure class="review"><span class="stars" aria-hidden="true">★★★★★</span><p>“I can’t express the amount of joy I feel every time I visit (especially during the holidays) The people that work here are super chill/friendly and experts at what they do…”</p><figcaption><span>MW</span><div>Matthew William Withers<small>Google review</small></div></figcaption></figure>
+<figure class="review"><span class="stars" aria-hidden="true">★★★★★</span><p>“This place has a large and varied selection of vintage and retro furniture and accessories, as well new items. Cute gifts too. Also, the Kudzu staff are really friendly and extremely helpful!”</p><figcaption><span>SK</span><div>Stacey K.<small>Google review</small></div></figcaption></figure>
+<figure class="review"><span class="stars" aria-hidden="true">★★★★★</span><p>“I love shopping here for my home and gifts. You can really find some unique pieces. It is a fun day even if you are just browsing.”</p><figcaption><span>AT</span><div>Andrea Tomlin<small>Google review</small></div></figcaption></figure>
+</div>
+</div>
+</section>
+
+<section class="pad story" id="story">
+<div class="wrap split">
+<div class="ph"><img src="images/vintage-kudzu-floor.jpg" alt="The Vintage Kudzu sales floor with marquee letters"><div class="owners"><img src="images/owners.jpg" alt="Owners George and Kate Lawes"><div><b>Kate &amp; George Lawes</b><span>Owners, with official 4-legged greeter Gabby</span></div></div></div>
+<div>
+<p class="eyebrow">Our story</p>
+<h2>Atlanta’s oldest family-owned antique &amp; furniture business</h2>
+<p>Consistently voted ‘Atlanta’s Best’ antique store since 1979, Kudzu has grown into one of Atlanta’s most beloved stores. Today it’s carried on by second-generation owner Kate Lawes and her husband George, who have built an international network sourcing goods from around the world.</p>
+<p>Shoppers love the huge, well-lit, air-conditioned space, the outdoor areas and the easy parking. Kate, George and Gabby invite you to stop in and say hello.</p>
+<div class="press"><span>American Pickers</span><span>HGTV</span><span>Good Morning Atlanta</span><span>People Magazine</span><span>Atlanta Magazine</span></div>
+<div style="margin-top:26px"><a class="btn btn-pink" href="https://kudzuantiques.com/about-kudzu/">Read Our Story</a></div>
+</div>
+</div>
+</section>
+
+<section class="pad services" id="services">
+<div class="wrap">
+<div class="head"><p class="eyebrow" style="color:var(--yellow)">Services</p><h2>More than a store</h2></div>
+<div class="svc">
+<a href="https://kudzuantiques.com/services/#lamprepair"><span class="ib"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 3h8l3 8H5zM12 11v7M8 21h8"/></svg></span><h3>Lamp Repair &amp; Shades</h3><p>Our onsite provider, Lucky Lamp Repair, fixes most lamps and chandeliers. Walk-ins welcome, plus Northstar shades special-ordered in any size or colour.</p><span class="more">Learn more →</span></a>
+<a href="https://kudzuantiques.com/services/#movies"><span class="ib"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3"/></svg></span><h3>Film &amp; Photo Rentals</h3><p>Hundreds of feature films, TV series, commercials and shoots have rented from Kudzu. For industry professionals only.</p><span class="more">Learn more →</span></a>
+<a href="https://kudzuantiques.com/custom-sofas/"><span class="ib"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 11V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3M2 13a2 2 0 0 1 4 0v2h12v-2a2 2 0 0 1 4 0v5H2zM5 18v2M19 18v2"/></svg></span><h3>Custom Sofas</h3><p>Made-in-USA sofas from Rowe, Robin Bruce and Cisco. Meet a sofa specialist and choose from hundreds of styles and fabrics.</p><span class="more">Learn more →</span></a>
+</div>
+</div>
+</section>
+
+<section class="pad" id="finds">
+<div class="wrap">
+<div class="head"><p class="eyebrow">Fresh finds</p><h2>See what’s new at Kudzu</h2><p>Our inventory changes every day. Here are a few recent favourites from our Instagram.</p></div>
+<div class="finds">
+<img src="images/ig-mod-chairs.jpg" alt="Mod occasional chairs on a vintage rug" style="object-position:center 60%">
+<img src="images/ig-holiday-table.jpg" alt="Holiday table with brass reindeer and glassware">
+<img src="images/ig-mugs.jpg" alt="Shelves of vintage mugs and Santa cups">
+<img src="images/exterior-wide.jpg" alt="The Kudzu store front in Decatur">
+</div>
+<div class="finds-cta"><a class="btn btn-pink" href="https://www.instagram.com/kudzuantiques/">Follow @kudzuantiques</a><a class="btn btn-line" href="https://kudzuantiques.com/news/">News &amp; Events</a></div>
+</div>
+</section>
+
+<section class="pad team" id="team">
+<div class="wrap split">
+<div>
+<p class="eyebrow">Meet Team Kudzu</p>
+<h2>Genuine hometown friendliness</h2>
+<p>Kudzu is known for its great service and the people who make it happen. No business can thrive without a caring and talented staff, and these people are the best!</p>
+<div style="margin-top:26px"><a class="btn btn-line" href="https://kudzuantiques.com/about-kudzu/#meetteam">Meet the Team</a></div>
+</div>
+<div class="ph"><img src="images/team.jpg" alt="The Kudzu team in berets on the store steps"></div>
+</div>
+</section>
+
+<section class="pad visit" id="visit">
+<div class="wrap">
+<div class="head"><p class="eyebrow">Come see us</p><h2>Plan your visit</h2></div>
+<div class="grid">
+<div class="vcard main">
+<p class="eyebrow">Decatur</p>
+<h3>Kudzu Antiques + Modern</h3>
+<dl>
+<dt>Address</dt><dd>2928 E Ponce De Leon Ave<br>Decatur, GA 30030</dd>
+<dt>Hours</dt><dd>Mon-Sat: 10:00am-6:00pm<br>Sunday: 12:00pm-6:00pm</dd>
+<dt>Phone</dt><dd><a href="tel:+14043736498">404-373-6498</a></dd>
+<dt>Email</dt><dd><a href="mailto:info@kudzuantiques.com">info@kudzuantiques.com</a></dd>
+</dl>
+<div class="actions"><a class="btn btn-yellow" href="https://maps.app.goo.gl/fucyAgLvwNG1ktbG9">Get Directions</a><a class="btn" style="color:#fff;box-shadow:inset 0 0 0 2px #fff" href="tel:+14043736498">Call the Store</a></div>
+</div>
+<div class="side">
+<div class="vcard">
+<p class="eyebrow">Sandy Springs · Sister store</p>
+<h3>Kudzu and Company</h3>
+<p>6450 Roswell Rd, Sandy Springs, GA 30328<br>Mon-Sat 10am-6pm · Sunday closed<br><a href="tel:+14042552548">404-255-2548</a> · <a href="https://kudzuandcompany.com">kudzuandcompany.com</a></p>
+</div>
+<div class="vcard">
+<p class="eyebrow">The Kudzu family</p>
+<div class="family">
+<div><b>Kudzu Archives</b>2935 E. Ponce de Leon Ave<br><a href="tel:+14703462869">470-346-2869</a></div>
+<div><b>Atlanta Antique Auctions</b>2935 E. Ponce de Leon Ave<br><a href="tel:+14703462926">470-346-2926</a></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<div class="cols">
+<div><div class="flogo"><img src="images/logo.jpg" alt="Kudzu Antiques + Modern" width="528" height="390"></div><p>Atlanta’s best vintage home store since 1979. 2928 E Ponce De Leon Ave, Decatur, GA 30030.</p></div>
+<div><h3>Shop</h3><ul><li><a href="https://kudzuantiques.com/antiques/">Antiques</a></li><li><a href="https://kudzuantiques.com/antiques/midcentury-modern/">Mid-Century</a></li><li><a href="https://kudzuantiques.com/new-and-modern/">New &amp; Modern</a></li><li><a href="https://kudzuantiques.com/gifts/">Gifts</a></li><li><a href="https://kudzuantiques.com/kudzu-dealers/">Dealers</a></li></ul></div>
+<div><h3>Kudzu</h3><ul><li><a href="https://kudzuantiques.com/about-kudzu/">About</a></li><li><a href="https://kudzuantiques.com/services/">Services</a></li><li><a href="https://kudzuantiques.com/news/">News</a></li><li><a href="https://kudzuantiques.com/contact/">Contact</a></li><li><a href="https://kudzuantiques.com/terms-returns/">Terms &amp; Returns</a></li></ul></div>
+<div><h3>Say hello</h3><ul><li><a href="tel:+14043736498">404-373-6498</a></li><li><a href="mailto:info@kudzuantiques.com">info@kudzuantiques.com</a></li><li><a href="https://www.instagram.com/kudzuantiques/">Instagram</a></li><li><a href="https://www.facebook.com/kudzuantiques">Facebook</a></li><li><a href="https://www.youtube.com/@KudzuAntiques">YouTube</a></li></ul></div>
+</div>
+<div class="legal"><span>© 2026 Kudzu Antiques + Modern. All Rights Reserved.</span><span>Concept redesign by Mayowa Adejayan</span></div>
+</div>
+</footer>
+
+<script>
+(function(){
+var b=document.querySelector('.menu-btn'),n=document.getElementById('main-nav');
+function set(o){b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu');n.classList.toggle('open',o);}
+b.addEventListener('click',function(){set(b.getAttribute('aria-expanded')!=='true');});
+n.querySelectorAll('button.top').forEach(function(t){t.addEventListener('click',function(){var it=t.parentNode,o=!it.classList.contains('open');n.querySelectorAll('.item.open').forEach(function(x){if(x!==it)x.classList.remove('open');});it.classList.toggle('open',o);t.setAttribute('aria-expanded',o);});});
+n.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false);});
+})();
+</script>
+</body>
+</html>
